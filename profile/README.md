@@ -1,10 +1,11 @@
 <div align="center">
 
   <a href="https://www.taberna.tech">
-    <img src="https://www.taberna.tech/Logo.png" alt="Taberna" width="88" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tabernatech/.github/main/profile/taberna-dark.png" />
+      <img src="https://raw.githubusercontent.com/tabernatech/.github/main/profile/taberna-light.png" alt="Taberna" width="300" />
+    </picture>
   </a>
-
-  <h1>Taberna Technology</h1>
 
   <p><em>AI That Actually Ships.</em></p>
 
